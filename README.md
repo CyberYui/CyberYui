@@ -82,7 +82,6 @@
 </table>
 
 ![Followers](https://img.shields.io/github/followers/CyberYui?style=flat-square&color=4D6BFE)
-![Repositories](https://img.shields.io/github/repos/CyberYui?style=flat-square&color=4D6BFE)
 ![Total Stars](https://img.shields.io/github/stars/CyberYui?style=flat-square&color=4D6BFE)
 
 ---
