@@ -68,12 +68,22 @@
 
 ---
 
-### 📊 Stats
+### 📊 GitHub Metrics
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./metrics-profile.svg" width="100%" alt="Profile Metrics">
+    </td>
+    <td width="50%" valign="top">
+      <img src="./metrics-social.svg" width="100%" alt="Social Metrics">
+    </td>
+  </tr>
+</table>
 
 ![Followers](https://img.shields.io/github/followers/CyberYui?style=flat-square&color=4D6BFE)
 ![Repositories](https://img.shields.io/github/repos/CyberYui?style=flat-square&color=4D6BFE)
 ![Total Stars](https://img.shields.io/github/stars/CyberYui?style=flat-square&color=4D6BFE)
-![Commits](https://img.shields.io/github/commit-activity/y/CyberYui/CyberYui?style=flat-square&color=4D6BFE)
 
 ---
 
