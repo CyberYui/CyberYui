@@ -38,7 +38,10 @@ jobs:
           plugin_languages_recent_load: 300
           plugin_languages_sections: most-used
           plugin_languages_threshold: 0%
-          plugin_lines: yes
+          # Disabled 2026-12-04: /repos/{o}/{r}/stats/contributors returns author:null for
+          # copilot-swe-agent commits, which crashes lowlighter/metrics v3.34 (lines.ejs reads
+          # plugins.lines.sections unguarded). Re-enable after the upstream fix ships.
+          plugin_lines: no
           plugin_lines_history_limit: 5
           plugin_lines_repositories_limit: 5
           plugin_lines_sections: base
