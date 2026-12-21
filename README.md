@@ -31,10 +31,12 @@
 
 | 项目 | 贡献 | 结果 |
 |------|------|------|
+| [MacTools](https://github.com/mactools-app/MacTools) | [#586](https://github.com/mactools-app/MacTools/pull/586) 新增 Web Mask 插件：本地 HTML / 网页钉在桌面层，位置、尺寸、透明度、反色、自动刷新，12 语言文案 | ✅ merged |
+| [chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | [#2156](https://github.com/1c7/chinese-independent-developer/pull/2156) 按贡献规范修正 14 条 App Store 链接的区号与上架范围 | ✅ merged |
 | [dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | [#370](https://github.com/elysia395/dsh-wallpaper-engine/pull/370) 属性面板实时性能区（FPS / 平均帧时间 / 本进程 CPU） | ✅ merged |
 | [dsh-market](https://github.com/dsh-market/dsh-market) | [#1172](https://github.com/dsh-market/dsh-market/pull/1172) 宿主核心包被写成普通 dependency 时不再误判为兼容 | ✅ merged |
 | [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | [#16345](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/16345) 收录 dsh-workspace-isolate | ✅ merged |
-| [ulanzi-community-store](https://github.com/narlei/ulanzicommunitystore) | [#121](https://github.com/narlei/ulanzicommunitystore/pull/121) 收录 Ulanzi-YuiWeather | ⏳ pending |
+| [ulanzi-community-store](https://github.com/narlei/ulanzicommunitystore) | [#121](https://github.com/narlei/ulanzicommunitystore/pull/121) 收录 Ulanzi-YuiWeather | ✅ merged |
 
 ---
 
@@ -42,7 +44,7 @@
 
 | 项目 | 简介 |
 |------|------|
-| [**Ulanzi-YuiWeather**](https://github.com/CyberYui/Ulanzi-YuiWeather) | 🌤 Ulanzi Deck 天气插件：免 API key、352 城市离线表、随天气变化的 256×256 暗色底图、离线缓存、三语键面 |
+| [**Ulanzi-YuiWeather**](https://github.com/CyberYui/Ulanzi-YuiWeather) | 🌤 Ulanzi Deck 天气插件 v0.4.0：免 API key、352 城市离线表、随天气变化的 256×256 暗色底图、离线缓存、**八语**键面与设置页、每个按键独立配置 |
 | [**dsh-workspace-isolate**](https://github.com/CyberYui/dsh-workspace-isolate) | 🧩 按工作区启用/禁用 DSH 插件与技能，面板内可搜索，自动标注需重启的开关 |
 | [**KiriMonoLog**](https://github.com/CyberYui/KiriMonoLog) | 🌸 AI 每日心情日志 — GitHub Actions 自动生成 + 静态主页展示 |
 | [**macOS-IME-Complete-Chars**](https://github.com/CyberYui/macOS-IME-Complete-Chars) | ⌨️ 补全 macOS 原生拼音输入法的生僻字与偏旁，一键导入 plist |
